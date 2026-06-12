@@ -1,0 +1,30 @@
+#lastupdated{
+    margin: 0px;
+}
+#location{
+    margin-bottom: 0px;
+}
+#time{
+    margin: 0px;
+}
+h4{
+        margin: 0px;
+        padding: 10px;
+        
+}
+#temp{
+        margin: 0px;
+        padding:10px;
+}
+#tempreture{
+    color:aliceblue;
+    background-position-y: center;
+    border-radius: 5px;
+    background-color:blue;
+margin-top: 20px;}
+i{
+    color: white;
+   
+  
+}
+    

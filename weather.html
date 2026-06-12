@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+<link rel ="stylesheet" href ="weather.css">
+<body>
+    <div>
+    <input id ="city" type = "text" placeholder="Enter your city">
+    <button id ="search">Search</button>
+    </div>
+    <div id ="place">
+        <div id ="tempreture">
+        
+        <h4 id ="gand">Tempreture <i class="fa-solid fa-cloud-sun"></i></h4>
+        
+        <p id="temp">13&degC</p>
+        
+        </div>
+        <h3 id ="location"> Gaya, Bihar, INDIA </h3>
+        <h6 id="lastupdated">Last updated</h6>
+        <h5 id="time">6:30pm</h5>
+        
+        <div>
+        <h1 id ="times"></h1>
+        <button id ='refresh'>refresh</button>
+        <button id ="button-stop">stop timer</button>
+        <button id ="resize">Resize to 50 px</button>
+        </div>
+    </div>
+    <script src ="weather.js"></script>
+</body>
+</html>
